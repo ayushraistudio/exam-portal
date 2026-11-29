@@ -25,6 +25,7 @@ Built with **React.js** and powered by **Firebase**.
 - **Leaderboards:** Compare performance with other candidates globally or institute-wise.
 - **Profile:** Manage bio, social links, and view exam history.
 
+
 ### 🌟 Common Features
 - **Role-Based Auth:** Secure Login/Signup for Students and Admins via Firebase.
 - **Theme System:** Built-in support for **Light, Dark, Ocean, and Orange** themes.
@@ -90,7 +91,7 @@ src/
 
 ---
 
-## 🚀 Getting Started
+## 🚀  Getting Started
 
 Follow these instructions to run the project locally.
 
